@@ -1,0 +1,277 @@
+{
+  "video-generator": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "tiktok-video-analyzer": {
+    "status": "ISSUE",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "ISSUE",
+        "issues": [
+          {
+            "line": 45,
+            "category": "suspicious_urls",
+            "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+            "snippet": "https://chromewebstore.google.com/detail/creatop-free-tiktok-video/delhbcobkiagflejjaipegpoeoghpelj"
+          }
+        ]
+      },
+      {
+        "file": "references/output-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": [
+      {
+        "line": 45,
+        "category": "suspicious_urls",
+        "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+        "snippet": "https://chromewebstore.google.com/detail/creatop-free-tiktok-video/delhbcobkiagflejjaipegpoeoghpelj"
+      }
+    ]
+  },
+  "creator-analysis": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/output-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "ugc-hook-analyzer": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/output-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "short-video-hook-lab": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/hook-patterns.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "audio-to-text-caption": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/output-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "video-thumbnail-generator": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/output-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "cross-platform-recut-planner": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/recut-matrix-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "tiktok-growth": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "creator-performance-audit": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/output-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "ugc-brief-to-script-engine": {
+    "status": "CLEAN",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/script-pack-template.md",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "pexels-video-selector": {
+    "status": "ISSUE",
+    "files": [
+      {
+        "file": "SKILL.md",
+        "status": "CLEAN",
+        "issues": []
+      },
+      {
+        "file": "references/api_reference.md",
+        "status": "ISSUE",
+        "issues": [
+          {
+            "line": 32,
+            "category": "suspicious_urls",
+            "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+            "snippet": "| `https://api.pexels.com/v1/videos/search` | `GET` | Retrieve candidate videos from English search terms |"
+          },
+          {
+            "line": 33,
+            "category": "suspicious_urls",
+            "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+            "snippet": "| `https://api.pexels.com/v1/videos/videos/:id` | `GET` | Retrieve a specific video when deeper inspection is needed |"
+          },
+          {
+            "line": 34,
+            "category": "suspicious_urls",
+            "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+            "snippet": "| `https://api.pexels.com/v1/videos/popular` | `GET` | Optional fallback when thematic search is not required |"
+          }
+        ]
+      },
+      {
+        "file": "scripts/_shared.py",
+        "status": "ISSUE",
+        "issues": [
+          {
+            "line": 23,
+            "category": "secret_exfil",
+            "pattern": "os\\.getenv\\s*\\(.*(KEY|TOKEN|SECRET|PASSWORD)",
+            "snippet": "env_key = os.getenv(\"PEXELS_API_KEY\", \"\").strip()"
+          }
+        ]
+      },
+      {
+        "file": "scripts/select_pexels_video.py",
+        "status": "ISSUE",
+        "issues": [
+          {
+            "line": 21,
+            "category": "suspicious_urls",
+            "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+            "snippet": "PEXELS_SEARCH_URL = \"https://api.pexels.com/v1/videos/search\""
+          }
+        ]
+      },
+      {
+        "file": "templates/pexels_api_key.txt",
+        "status": "CLEAN",
+        "issues": []
+      }
+    ],
+    "issues": [
+      {
+        "line": 32,
+        "category": "suspicious_urls",
+        "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+        "snippet": "| `https://api.pexels.com/v1/videos/search` | `GET` | Retrieve candidate videos from English search terms |"
+      },
+      {
+        "line": 33,
+        "category": "suspicious_urls",
+        "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+        "snippet": "| `https://api.pexels.com/v1/videos/videos/:id` | `GET` | Retrieve a specific video when deeper inspection is needed |"
+      },
+      {
+        "line": 34,
+        "category": "suspicious_urls",
+        "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+        "snippet": "| `https://api.pexels.com/v1/videos/popular` | `GET` | Optional fallback when thematic search is not required |"
+      },
+      {
+        "line": 23,
+        "category": "secret_exfil",
+        "pattern": "os\\.getenv\\s*\\(.*(KEY|TOKEN|SECRET|PASSWORD)",
+        "snippet": "env_key = os.getenv(\"PEXELS_API_KEY\", \"\").strip()"
+      },
+      {
+        "line": 21,
+        "category": "suspicious_urls",
+        "pattern": "https?://(?!(?:www\\.)?(tiktok|pexels|openai|github|pypi|docs\\.python|googleapis|amazon|cloudfront)\\.)",
+        "snippet": "PEXELS_SEARCH_URL = \"https://api.pexels.com/v1/videos/search\""
+      }
+    ]
+  }
+}
